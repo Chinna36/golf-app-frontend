@@ -9,7 +9,7 @@ function Dashboard() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/scores")
+      .get("https://golf-app-backend-p6zb.onrender.com/api/scores")
       .then((response) => {
         const backendScores = response.data.map((item) => item.score);
         setScores(backendScores);
